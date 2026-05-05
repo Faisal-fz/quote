@@ -1,0 +1,76 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Page */
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #4f46e5, #9333ea);
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+/* Header */
+.title {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* Cards Layout */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  width: 300px;
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Quote */
+.quote {
+  font-style: italic;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.card-footer {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.author {
+  color: #4f46e5;
+  font-size: 16px;
+}
+
+.date {
+  font-size: 12px;
+  color: gray;
+}
